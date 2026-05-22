@@ -1,0 +1,14 @@
+streamlit
+transformers
+torch
+accelerate
+sentencepiece
+openai
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+langchain
+langchain-community
